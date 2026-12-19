@@ -442,7 +442,7 @@ function updateBisect(btn) { /* delayed on keypress to let the input value updat
 }
 </script>
 
-<noscript><p><b>This page requires JavaScript to work.</b> You can download the latest build directly from the <a href="//ci.86box.net/job/86Box/lastSuccessfulBuild/">Jenkins page</a>.</p></noscript>
+<noscript><p><b>This page requires JavaScript to work.</b> You can download the latest build directly from the <a href="//ci.86box.net/job/86Box/lastSuccessfulBuild/">Jenkins page</a>.</p><style>form#buildform { display: none; }</style></noscript>
 <form id="buildform" action="#" onsubmit="return false">
 <div id="bisectform">
 	<b>Good build:</b> <input type="text" inputmode="numeric" pattern="#?\d*" id="goodbuild" size="4" class="bisectgood" oninput="updateBisect()" onkeypress="setTimeout(updateBisect, 1)" onchange="updateBisect()" /><br />
